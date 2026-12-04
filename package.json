@@ -69,7 +69,7 @@
     "smartystreets-javascript-sdk": "^1.6.0",
     "square": "^8.1.0",
     "typescript": "^5.1.6",
-    "ws": "^7.5.2",
+    "ws": "^7.5.14",
     "yarn": "^1.22.19"
   },
   "devDependencies": {
